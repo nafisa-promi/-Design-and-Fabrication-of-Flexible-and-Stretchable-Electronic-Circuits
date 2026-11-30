@@ -24,7 +24,7 @@
 
 <br/><br/>
 
-<img src="assets/stretchable_mcu_demo.png" width="85%" alt="Flexible and stretchable microcontroller under deformation" />
+<img src="stretchable_mcu_demo.png" width="85%" alt="Flexible and stretchable microcontroller under deformation" />
 
 <sub><i>A working microcontroller circuit on PDMS — bent, twisted and stretched while the LEDs stay lit.</i></sub>
 
