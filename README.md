@@ -106,16 +106,7 @@ This work was published as a journal article in **Engineering Research Express**
 
 📄 **[Read the paper →](PAPER_LINK_HERE)**
 
-```bibtex
-@article{stretchable_copper_circuits,
-  title   = {<Paper title>},
-  author  = {<Authors>},
-  journal = {Engineering Research Express},
-  publisher = {IOP Publishing},
-  year    = {<Year>},
-  doi     = {<DOI>}
-}
-```
+
 
 ---
 
