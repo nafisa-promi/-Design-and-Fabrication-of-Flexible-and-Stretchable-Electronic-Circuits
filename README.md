@@ -24,7 +24,7 @@
 
 <br/><br/>
 
-<img src="stretchable_mcu_demo.png" width="85%" alt="Flexible and stretchable microcontroller under deformation" />
+<img src="soft pcb.png" width="85%" alt="Flexible and stretchable microcontroller under deformation" />
 
 <sub><i>A working microcontroller circuit on PDMS — bent, twisted and stretched while the LEDs stay lit.</i></sub>
 
@@ -56,7 +56,7 @@ The result: rapid fabrication from readily available materials and standard lab 
 ## ✦ Fabrication Process
 
 <div align="center">
-<img src="assets/fabrication_process.png" width="80%" alt="Fabrication process flow" />
+<img src="fabrication_process.png" width="80%" alt="Fabrication process flow" />
 </div>
 
 <br/>
