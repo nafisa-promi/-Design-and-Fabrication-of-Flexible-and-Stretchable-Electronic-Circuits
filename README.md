@@ -122,12 +122,3 @@ Supervised by **Dr. Muhammad Abdullah Arafat**, Professor, Department of Electri
 
 ---
 
-<div align="center">
-
-<sub>〰️ Made with copper, PDMS & a LaserJet printer 〰️</sub>
-
-<br/>
-
-⭐ *If you find this work interesting, consider giving the repo a star!*
-
-</div>
