@@ -63,13 +63,13 @@ The result: rapid fabrication from readily available materials and standard lab 
 
 | Step | Process | Description |
 |:---:|---|---|
-| **01** | 🖨️ Print layers | Print the circuit pattern as an etch resist onto copper foil using a LaserJet printer |
-| **02** |  Protect backside | Coat the back of the second layer with lacquer |
-| **03** | 🧱 Embed in PDMS | Attach the first printed layer to the PDMS substrate |
-| **04** | 🧪 Etch | Remove exposed copper with ferric chloride, leaving the serpentine traces |
-| **05** | 🫧 Dissolve | Strip the lacquer from the second layer with acetone |
-| **06** | 🔗 Integrate | Align and bond both layers |
-| **07** | ✅ Final PCB | A fully flexible, stretchable printed circuit board |
+| **01** | Print layers | Print the circuit pattern as an etch resist onto copper foil using a LaserJet printer |
+| **02** | Protect backside | Coat the back of the second layer with lacquer |
+| **03** | Embed in PDMS | Attach the first printed layer to the PDMS substrate |
+| **04** | Etch | Remove exposed copper with ferric chloride, leaving the serpentine traces |
+| **05** | Dissolve | Strip the lacquer from the second layer with acetone |
+| **06** | Integrate | Align and bond both layers |
+| **07** | Final PCB | A fully flexible, stretchable printed circuit board |
 
 ---
 
