@@ -36,7 +36,7 @@
 
 > **Stretchable electronics shouldn't need a cleanroom.**
 
-This project presents a **novel, low-cost fabrication method** for flexible and stretchable electronic circuits, developed as my undergraduate thesis at **BUET** under the supervision of **Dr. Muhammad Abdullah Arafat**, Professor, Department of Electrical and Electronic Engineering.
+This research project presents a **novel, low-cost fabrication method** for flexible and stretchable electronic circuits, developed as my undergraduate thesis at **BUET** under the supervision of **Dr. Muhammad Abdullah Arafat**, Professor, Department of Electrical and Electronic Engineering.
 
 Conductive traces are made from **copper foil patterned into serpentine geometries**, which lets the circuit stretch mechanically while keeping electrical continuity. The etch-resist pattern is printed **directly onto copper foil with an ordinary LaserJet printer**, then the foil is embedded in a **PDMS** substrate and selectively etched.
 
