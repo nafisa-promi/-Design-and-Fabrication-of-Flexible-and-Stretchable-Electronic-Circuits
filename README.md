@@ -1,6 +1,6 @@
 <div align="center">
 
-# 〰️ Flexible & Stretchable Copper-Based Printed Electronics
+# Flexible & Stretchable Copper-Based Printed Electronics
 
 ### *Low-cost serpentine copper circuits on PDMS for soft and wearable systems*
 
@@ -44,16 +44,16 @@ The result: rapid fabrication from readily available materials and standard lab 
 
 <table>
 <tr>
-<td align="center" width="25%">🖨️<br/><b>Printer-based</b><br/><sub>Commercial LaserJet for patterning</sub></td>
-<td align="center" width="25%">🪱<br/><b>Serpentine traces</b><br/><sub>Geometry absorbs strain</sub></td>
-<td align="center" width="25%">🧪<br/><b>Simple chemistry</b><br/><sub>Ferric chloride + acetone</sub></td>
-<td align="center" width="25%">⌚<br/><b>Wearable-ready</b><br/><sub>Stable under cyclic strain</sub></td>
+<td align="center" width="25%"><br/><b>Printer-based</b><br/><sub>Commercial LaserJet for patterning</sub></td>
+<td align="center" width="25%"><b>Serpentine traces</b><br/><sub>Geometry absorbs strain</sub></td>
+<td align="center" width="25%"><br/><b>Simple chemistry</b><br/><sub>Ferric chloride + acetone</sub></td>
+<td align="center" width="25%"><br/><b>Wearable-ready</b><br/><sub>Stable under cyclic strain</sub></td>
 </tr>
 </table>
 
 ---
 
-## ✦ Fabrication Process
+## Fabrication Process
 
 <div align="center">
 <img src="fabrication_process.png" width="80%" alt="Fabrication process flow" />
@@ -64,7 +64,7 @@ The result: rapid fabrication from readily available materials and standard lab 
 | Step | Process | Description |
 |:---:|---|---|
 | **01** | 🖨️ Print layers | Print the circuit pattern as an etch resist onto copper foil using a LaserJet printer |
-| **02** | 💅 Protect backside | Coat the back of the second layer with lacquer |
+| **02** |  Protect backside | Coat the back of the second layer with lacquer |
 | **03** | 🧱 Embed in PDMS | Attach the first printed layer to the PDMS substrate |
 | **04** | 🧪 Etch | Remove exposed copper with ferric chloride, leaving the serpentine traces |
 | **05** | 🫧 Dissolve | Strip the lacquer from the second layer with acetone |
@@ -73,20 +73,20 @@ The result: rapid fabrication from readily available materials and standard lab 
 
 ---
 
-## ✦ Results
+## Results
 
 We fabricated a **microcontroller-based electronic circuit** that keeps working under mechanical stress.
 
-- 🔁 **Stretching:** stable resistance under repeated strain
-- ↩️ **Bending:** continuous operation while flexed
-- 🌀 **Twisting:** traces stay intact under torsion
-- ⚡ **Cyclic loading:** reliable for long-term wearable use
+- **Stretching:** stable resistance under repeated strain
+- **Bending:** continuous operation while flexed
+- **Twisting:** traces stay intact under torsion
+- **Cyclic loading:** reliable for long-term wearable use
 
 Electrical and mechanical characterization showed **stable resistance** across repeated stretching, bending, twisting and other deformations.
 
 ---
 
-## ✦ Video Demonstration
+## Video Demonstration
 
 <div align="center">
 
@@ -110,13 +110,13 @@ This work was published as a journal article in **Engineering Research Express**
 
 ---
 
-## ✦ Applications
+## Applications
 
 `Wearable biomedical sensors` · `Soft robotics` · `Smart textiles` · `Health monitoring patches` · `Electronic skin`
 
 ---
 
-## ✦ Acknowledgements
+## Acknowledgements
 
 Supervised by **Dr. Muhammad Abdullah Arafat**, Professor, Department of Electrical and Electronic Engineering, **Bangladesh University of Engineering and Technology (BUET)**. Thanks to everyone in the research group who contributed to this work.
 
